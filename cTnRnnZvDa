@@ -1,0 +1,21 @@
+import random
+
+# Generate a random list of 10 numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+print("Random list:", random_list)
+
+# Calculate the sum of the list
+total = sum(random_list)
+print("Sum of the list:", total)
+
+# Find the largest number in the list
+max_num = max(random_list)
+print("Largest number in the list:", max_num)
+
+# Sort the list in ascending order
+sorted_list = sorted(random_list)
+print("Sorted list:", sorted_list) 
+
+# Calculate the mean of the list
+mean = total / len(random_list)
+print("Mean of the list:", mean)
